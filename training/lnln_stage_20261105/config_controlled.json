@@ -1,0 +1,16 @@
+{
+  "dataset": "MMSA MOSI aligned_50, same frozen cached BERT as paired MOSI experiments",
+  "seeds": [4101, 4102, 4103],
+  "train_kinds": ["post", "pre_unk"],
+  "epochs": 120,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "min_learning_rate": 0.000001,
+  "weight_decay": 0.0001,
+  "cpu_threads": 2,
+  "gradient_clip": 1.0,
+  "selection": "equal mean validation MAE over clean, post30 (3 windows), pre_unk30 (3 windows)",
+  "output": "regression only; binary metrics derived from intensity, no three-class head",
+  "upstream_commit": "80a052c62b7b3b7a6cb6956846e9d9c121f56eda",
+  "adaptations": ["aligned50", "frozen cached BERT", "shared MOSI schedules", "120 epoch cosine schedule", "sample-major adversarial labels", "batch-safe completeness squeeze", "validation-only single checkpoint"]
+}

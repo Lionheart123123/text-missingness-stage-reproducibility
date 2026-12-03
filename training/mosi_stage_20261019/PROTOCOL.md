@@ -1,0 +1,1 @@
+Frozen BERT, matched contiguous spans, seeds 4101/4102/4103, 120 epochs. See config.json and the repository README for selection and evaluation.

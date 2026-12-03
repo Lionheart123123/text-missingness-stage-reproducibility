@@ -1,0 +1,56 @@
+{
+  "dataset": "MMSA MOSI aligned_50, SDK standard source-video folds",
+  "dataset_sha256": "d3994fd25681f9c7ad6e9c6596a6fe9b4beb85ff7d478ba978b124139002e5f9",
+  "seeds": [
+    4101,
+    4102,
+    4103
+  ],
+  "train_kinds": [
+    "post",
+    "pre_unk"
+  ],
+  "rates": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "primary_rate": 0.3,
+  "mask_repeats": {
+    "train": [
+      2101,
+      2102,
+      2103
+    ],
+    "valid": [
+      3101,
+      3102,
+      3103
+    ],
+    "test": [
+      5101,
+      5102,
+      5103
+    ]
+  },
+  "hidden_dim": 64,
+  "dropout": 0.15,
+  "batch_size": 64,
+  "epochs": 120,
+  "learning_rate": 0.0008,
+  "min_learning_rate": 1e-05,
+  "weight_decay": 0.0001,
+  "lambda_reg": 0.8,
+  "lambda_rec": 0.15,
+  "lambda_consistency": 0.0,
+  "clean_probability": 0.2,
+  "selection": "equal mean raw MAE: clean, post 30% mean of 3 masks, pre_unk 30% mean of 3 masks",
+  "schedule": "fixed 120-epoch cosine; no early stopping or hyperparameter search",
+  "bert_model": "google-bert/bert-base-uncased",
+  "bert_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+  "bert_cache": null,
+  "bert_batch_size": 64,
+  "cpu_threads": 8,
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 10192026
+}
